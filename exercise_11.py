@@ -7,5 +7,5 @@ def check_agent_capacity(active_tasks):
         return "Overloaded" 
 
 print(check_agent_capacity(2)) 
-print(check_agent_capacity(5)) 
+print(check_agent_capacity(6)) 
 print(check_agent_capacity(9)) 
